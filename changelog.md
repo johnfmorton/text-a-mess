@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-31
+
+### Changed
+
+- Updated Next.js from 16.3.5 to 16.4.5, with `eslint-config-next` to match.
+
+### Security
+
+- Updated transitive dependencies (brace-expansion, semver, zod, minimatch, js-yaml, cross-spawn, source-map-js) to newer versions, clearing all issues reported by `npm audit`.
+
 ## [1.1.0] - 2026-09-13
 
 ### Changed
